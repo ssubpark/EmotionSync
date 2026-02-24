@@ -1,0 +1,45 @@
+﻿# Global ignores
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# Environment files
+.env
+*.env
+EmotionSyncServer/.env
+EmotionSyncServer/.venv/
+EmotionSyncServer/venv/
+EmotionSyncServer/env/
+capstone/local.properties
+capstone/app/google-services.json
+
+# Build outputs
+EmotionSyncServer/.gradle/
+EmotionSyncServer/build/
+EmotionSyncServer/bin/
+EmotionSyncServer/EmotionSyncServer/.gradle/
+EmotionSyncServer/EmotionSyncServer/build/
+EmotionSyncServer/EmotionSyncServer/bin/
+capstone/.gradle/
+capstone/build/
+capstone/app/build/
+
+# IDE
+.idea/
+.vscode/
+
+# Local presentation sources (keep raw files out of git)
+docs/ppt_assets/
+ppt_Refactoring.pdf
+피피티.txt
+System_Achitecture.png
